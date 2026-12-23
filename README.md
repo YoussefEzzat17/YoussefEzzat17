@@ -21,7 +21,7 @@
 
 ## 👋 About me
 
-<img src="assets/tech-orbit.svg" align="right" width="44%" alt="Angular at the centre, with TypeScript, RxJS, HTML, CSS, Tailwind, Sass, Node.js, Spring, Git, Figma and JavaScript orbiting it" />
+<img src="assets/about-orbit.svg" align="right" width="44%" alt="Angular at the centre, with TypeScript, RxJS, HTML, CSS, Tailwind, Sass, Node.js, Spring, Git, Figma and JavaScript orbiting it" />
 
 - 🏦 **Front-End Developer at Suez Canal Bank**, building bilingual (English and Arabic) digital-lending applications for SMEs and doctors with Angular.
 - 🎓 **B.Sc. in Computer and Information Sciences**, Faculty of Computer and Information Sciences, Ain Shams University (2018 – 2022).
