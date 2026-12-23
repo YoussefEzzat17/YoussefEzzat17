@@ -66,6 +66,7 @@ A free, full-stack platform that teaches modern **Angular 22** in **English and 
 </p>
 
 <a href="https://angular-lab-omega.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-DD0031?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/YoussefEzzat17/angular-lab"><img src="https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 
 <br />
 
