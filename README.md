@@ -1,203 +1,223 @@
-<img src="banner_github.png" alt="GitHub Banner" width="100%" />
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:DD0031&height=220&section=header&text=Youssef%20Ezzat&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Front-End%20Developer%20%E2%80%A2%20Angular&descSize=22&descAlignY=58" width="100%" alt="Youssef Ezzat, Front-End Developer, Angular" />
+</p>
 
-# 💫 About Me
+<p align="center">
+  <a href="https://youssef-ezzat.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=DD0031&center=true&vCenter=true&width=640&lines=Front-End+Developer+at+Suez+Canal+Bank;Angular+%E2%80%A2+TypeScript+%E2%80%A2+Signals+%E2%80%A2+RxJS;Creator+of+Angular+Lab;Building+fast%2C+accessible+web+apps" alt="Front-End Developer at Suez Canal Bank. Angular, TypeScript, Signals, RxJS. Creator of Angular Lab." />
+  </a>
+</p>
 
-💻 Motivated **MERN Stack Software Engineer** with a passion for building responsive and dynamic full-stack web applications.  
-🛠️ Skilled in modern frontend and backend technologies such as **React.js, Angular, Next.js, Node.js, Express, MongoDB**.  
-🅰️ Building modern **Angular** apps — standalone components, Signals, RxJS and Tailwind CSS (see the featured projects below).  
-🤝 Team player with strong problem-solving skills and a focus on writing clean, maintainable code following best practices.  
-🚀 Constantly exploring new tools, frameworks, and ways to improve performance and user experience.
+<p align="center">
+  <a href="https://youssef-ezzat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/youssef-ezzat17/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ezzatyoussef79@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://angular-lab-omega.vercel.app/"><img src="https://img.shields.io/badge/Angular_Lab-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular Lab" /></a>
+  <img src="https://komarev.com/ghpvc/?username=YoussefEzzat17&style=for-the-badge&color=1a1a2e&label=Profile+views" alt="Profile views" />
+</p>
 
 ---
 
-## 🌐 Connect With Me
+## 👋 About me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://youssef-ezzat.vercel.app/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ezzatyoussef79@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-ezzat17/)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/Youssef.Ezzat17/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/youssefezzat___/)
+<table>
+  <tr>
+    <td width="55%" valign="top">
+
+- 🏦 **Front-End Developer at Suez Canal Bank**, building bilingual (English and Arabic) digital-lending apps for SMEs and doctors with Angular.
+- ⚡ I care about **performance and accessibility**: `@defer`, OnPush, lazy loading, optimized images and SEO.
+- 🧪 Unit testing with **Jest**, working in **Agile (Scrum)** teams.
+- 🅰️ Creator of **[Angular Lab](https://angular-lab-omega.vercel.app/)**, a free platform that teaches modern Angular 22 in English and Arabic.
+- 🎓 ITI Professional Diploma (MEAN Stack) and B.Sc. in Computer and Information Sciences, Ain Shams University.
+- 🌱 Currently learning **Spring Boot** and backend design.
+
+</td>
+    <td width="45%" valign="top">
+
+```ts
+const youssef = {
+  role: 'Front-End Developer',
+  company: 'Suez Canal Bank',
+  location: 'Cairo, Egypt',
+  stack: ['Angular', 'TypeScript',
+          'Signals', 'RxJS'],
+  learning: ['Spring Boot', 'PostgreSQL'],
+  building: 'Angular Lab',
+  languages: ['Arabic', 'English'],
+};
+```
+
+</td>
+  </tr>
+</table>
 
 ---
 
-## ⭐ Featured Projects
+## ⭐ Featured projects
+
+### 🅰️ Angular Lab: learn Angular by building
+
+<p align="center">
+  <a href="https://angular-lab-omega.vercel.app/"><img src="assets/featured/angular-lab-home.jpg" width="100%" alt="Angular Lab home page" /></a>
+</p>
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="assets/featured/angular-lab-lesson.jpg" width="100%" alt="A lesson with a live demo" /><br /><sub><b>Lessons with live demos</b></sub></td>
+    <td width="33%" align="center"><img src="assets/featured/angular-lab-build.jpg" width="100%" alt="The Build it editor with a live preview" /><br /><sub><b>Build it: code and live preview</b></sub></td>
+    <td width="33%" align="center"><img src="assets/featured/angular-lab-exam.jpg" width="100%" alt="The final exam" /><br /><sub><b>Final exam and certificate</b></sub></td>
+  </tr>
+</table>
+
+A free, full-stack platform that teaches modern **Angular 22** in **English and Arabic**, from the first component to deploying a real app.
+
+- 📚 **38 interactive lessons** with live demos and a quiz after every topic
+- 💻 **In-browser code editor** (Monaco) with a live preview, guided "Build it" tasks and a capstone project
+- 🎓 **Final exam**: 50 questions in 75 minutes, graded on the server, with a **verifiable certificate** you can add to LinkedIn
+- 🔥 Streaks, XP, levels and badges, plus sign-in with Google and progress synced across devices
+
+<p>
+  <img src="https://img.shields.io/badge/Angular-22-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular 22" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+<a href="https://angular-lab-omega.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-DD0031?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
+
+<br />
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://youssefezzat17.github.io/angular-lab/">
-        <img src="https://raw.githubusercontent.com/YoussefEzzat17/angular-lab/main/docs/screenshots/home-dark.png" alt="Angular Lab in dark mode" width="100%" />
-        <br /><br />
-        <img src="https://raw.githubusercontent.com/YoussefEzzat17/angular-lab/main/docs/screenshots/home-light.png" alt="Angular Lab in light mode" width="100%" />
-      </a>
+      <a href="https://youssef-ezzat.vercel.app/"><img src="assets/featured/portfolio.jpg" width="100%" alt="Portfolio home page" /></a>
     </td>
-    <td valign="top">
-      <h3>🅰️ Angular Lab</h3>
-      A hands-on playground for learning Angular — 15 interactive lessons, each split into sections and closed by a quiz.<br/><br/>
-      <img src="https://img.shields.io/badge/Angular-20-DD0031?style=flat-square&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/RxJS-7.8-B7178C?style=flat-square&logo=reactivex&logoColor=white" />
-      <ul>
-        <li>Final quiz per topic: 6 random questions, 75% to pass</li>
-        <li>Progress tracking and a dashboard with day streak and "Save for later"</li>
-        <li>Light &amp; dark themes, command palette (⌘K), responsive with mobile bottom navigation</li>
-        <li>Built with standalone components, signals and the new control flow (no NgModules); tested and deployed to GitHub Pages with GitHub Actions</li>
-      </ul>
-      <a href="https://youssefezzat17.github.io/angular-lab/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/YoussefEzzat17/angular-lab"><b>📦 Source code</b></a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://youssef-ezzat.vercel.app/">
-        <img src="./Portfolio.png" alt="Portfolio screenshot" width="100%" />
-      </a>
-    </td>
-    <td valign="top">
       <h3>👨‍💻 Portfolio</h3>
-      A premium, interactive personal portfolio built with Angular 18, TypeScript and Tailwind CSS.<br/><br/>
-      <img src="https://img.shields.io/badge/Angular-18-DD0031?style=flat-square&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+      A personal portfolio built with <b>Angular</b>, <b>TypeScript</b> and <b>Tailwind CSS</b>.
       <ul>
-        <li>3D project carousel with detail modal</li>
-        <li>Dark / light mode with 3 runtime color themes</li>
+        <li>3D project carousel with a detail modal</li>
+        <li>Dark and light mode with 3 color themes</li>
         <li>Scroll-aware navigation and reveal animations</li>
-        <li>Validated contact form via EmailJS</li>
+        <li>Validated contact form with EmailJS</li>
       </ul>
-      <a href="https://youssef-ezzat.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/YoussefEzzat17/youssef-portfolio"><b>📦 Source code</b></a>
+      <a href="https://youssef-ezzat.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/YoussefEzzat17/youssef-portfolio"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍲 Yummy: food recipe discovery</h3>
+      A recipe app on <b>TheMealDB API</b>, built with <b>JavaScript</b>, <b>jQuery</b> and <b>Bootstrap</b>.
+      <ul>
+        <li>Search by name or first letter, with debounced input</li>
+        <li>Browse by category, area or ingredient</li>
+        <li>Meal details with ingredients, instructions and video</li>
+        <li>Error handling, empty states and keyboard support</li>
+      </ul>
+      <a href="https://youssefezzat17.github.io/Yummy/"><img src="https://img.shields.io/badge/Live_demo-F59E0B?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/YoussefEzzat17/Yummy"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://youssefezzat17.github.io/Yummy/"><img src="assets/featured/yummy-home.jpg" width="100%" alt="Yummy home page" /></a>
     </td>
   </tr>
 </table>
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Tech stack
 
-**Languages**  
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg?style=for-the-badge&logo=vue.js&logoColor=white)
-
-**Styling**  
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend & Tools**  
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4DB33D.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Context API](https://img.shields.io/badge/Context--API-000000?style=for-the-badge&logo=react)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-**Other Tools**  
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
+<table align="center">
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap,react,nextjs,vue,redux&perline=12" alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind CSS, Bootstrap, React, Next.js, Vue, Redux" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,spring,java,postgres,mysql,mongodb&perline=12" alt="Node.js, Express, Spring Boot, Java, PostgreSQL, MySQL, MongoDB" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,netlify,postman,jest,figma,ps&perline=12" alt="Git, GitHub, GitHub Actions, Docker, Vercel, Netlify, Postman, Jest, Figma, Photoshop" /></td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YoussefEzzat17&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark&title_color=DD0031&icon_color=DD0031" />
+    <img src="https://github-readme-stats.vercel.app/api?username=YoussefEzzat17&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=DD0031&icon_color=DD0031" height="170" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefEzzat17&layout=compact&langs_count=8&hide_border=true&theme=github_dark&title_color=DD0031" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefEzzat17&layout=compact&langs_count=8&hide_border=true&title_color=DD0031" height="170" alt="Most used languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=YoussefEzzat17&hide_border=true&theme=github-dark-blue&ring=DD0031&fire=DD0031&currStreakLabel=DD0031" />
+    <img src="https://streak-stats.demolab.com?user=YoussefEzzat17&hide_border=true&ring=DD0031&fire=DD0031&currStreakLabel=DD0031" alt="GitHub streak" />
+  </picture>
+</p>
+
+---
+
+## 🧩 More projects
 
 <table>
   <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=YoussefEzzat17&theme=dark&hide_border=false&include_all_commits=true&count_private=true" />
+    <td width="50%" valign="top" align="center">
+      <a href="https://react-movie-plum.vercel.app/"><img src="assets/projects/movie.jpg" width="100%" alt="Movie App" /></a>
+      <h4>🎬 Movie App</h4>
+      Movie browsing with search, a slider and pagination.<br />
+      <sub>React • React Router • Context API • Bootstrap</sub><br /><br />
+      <a href="https://react-movie-plum.vercel.app/">Live demo</a> • <a href="https://github.com/YoussefEzzat17/React-Movie">Source</a>
     </td>
-    <td>
-      <img src="https://streak-stats.demolab.com?user=YoussefEzzat17&theme=dark&hide_border=false" />
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/YoussefEzzat17/NextJS-CRUD-App"><img src="assets/projects/nextstore.jpg" width="100%" alt="Nextstore" /></a>
+      <h4>🛒 Nextstore: product manager</h4>
+      Product management with full CRUD on a REST API.<br />
+      <sub>Next.js • Material UI • REST API</sub><br /><br />
+      <a href="https://github.com/YoussefEzzat17/NextJS-CRUD-App">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youssefezzat17.github.io/weather/"><img src="assets/projects/weather.jpg" width="100%" alt="Weather App" /></a>
+      <h4>🌦️ Weather App</h4>
+      A three-day forecast for any city.<br />
+      <sub>HTML5 • CSS3 • JavaScript</sub><br /><br />
+      <a href="https://youssefezzat17.github.io/weather/">Live demo</a> • <a href="https://github.com/YoussefEzzat17/weather">Source</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/YoussefEzzat17/Memory-Game"><img src="assets/projects/memory-game.jpg" width="100%" alt="Memory Game" /></a>
+      <h4>🧠 Memory Game</h4>
+      A card-matching game that trains short-term memory.<br />
+      <sub>HTML5 • CSS3 • JavaScript</sub><br /><br />
+      <a href="https://github.com/YoussefEzzat17/Memory-Game">Source</a>
     </td>
   </tr>
 </table>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefEzzat17&theme=dark&hide_border=false&layout=compact" />
-
 ---
 
-[![](https://visitcount.itsvg.in/api?id=YoussefEzzat17&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🤝 Connect with me
 
-
-## 🧩 More Projects
-
-### 🔹 [Movie App](https://moviereactsite.netlify.app/)
-A modern React.js movie browsing app with dark theme, search functionality, image slider, and context-based state management.  
-**Tech Stack**: React.js, React Router, Bootstrap, Context API
 <p align="center">
-  <img src="./Movie1.png" alt="Movie App image" width="45%" />
-  <img src="./Movie2.png" alt="Movie App image" width="45%" />
-  <img src="./Movie3.png" alt="Movie App image" width="45%" />
-  <img src="./Movie4.png" alt="Movie App image" width="45%" />
+  <a href="https://youssef-ezzat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/youssef-ezzat17/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ezzatyoussef79@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.facebook.com/Youssef.Ezzat17/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/youssefezzat___/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
----
-
-### 🔹 [Nextstore – Product Manager](https://next-crud-app.netlify.app/)
-A full-stack Next.js 13 product management app with seamless CRUD operations, Material-UI design, RESTful API integration, and App Router-based architecture.  
-**Tech Stack**: Next.js 13, MUI, RESTful API
 <p align="center">
-  <img src="./Next1.png" alt="Product image" width="45%" />
-  <img src="./Next2.png" alt="Product image" width="45%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DD0031,50:16213e,100:1a1a2e&height=120&section=footer" width="100%" alt="" />
 </p>
-
----
-
-### 🔹 [Yummy – Food Discovery App](https://youssefezzat17.github.io/Yummy/)
-An elegant UI to discover delicious meals and recipes with responsive design and real-time search.  
-**Tech Stack**: HTML5, CSS3, JavaScript, Bootstrap, jQuery
-<p align="center">
-  <img src="./Yummy1.png" alt="Yummy image" width="45%" />
-  <img src="./Yummy2.png" alt="Yummy image" width="45%" />
-</p>
-
----
-
-### 🔹 [Memory Game](https://memorygame-site.netlify.app/)
-A browser-based game to test and improve short-term memory with card matching logic.  
-**Tech Stack**: HTML5, CSS3, JavaScript
-<p align="center">
-  <img src="./MemoryGame1.png" alt="MemoryGame image" width="45%" />
-  <img src="./MemoryGame2.png" alt="MemoryGame image" width="45%" />
-</p>
-
----
-
-### 🔹 [Weather App](https://youssefezzat17.github.io/weather/)
-Simple and clean 3-day forecast app that allows users to view weather data by country.  
-**Tech Stack**: HTML5, CSS3, JavaScript
-<p align="center">
-  <img src="./Weather.png" alt="Weather image" width="100%" />
-</p>
-
----
-
-### 🔹 [VueStock – Product Management Dashboard](https://github.com/YoussefEzzat17/Vue-CRUD-Operations)
-A dynamic product management dashboard with advanced routing, search, filtering, and real-time CRUD functionality.  
-**Tech Stack**: Vue.js, Vuex, Axios, Bootstrap
-
----
-
-### 🔹 [DevFolio – Personal Portfolio Website](https://youssefezzat17.github.io/Devfolio/)
-A portfolio to showcase skills, projects, and contact info using modern HTML/CSS layout.  
-**Tech Stack**: HTML5, CSS3, JavaScript, Bootstrap
-<p align="center">
-  <img src="./Devfolio.png" alt="Devfolio image" width="100%" />
-</p>
-
----
-
-
-<!-- Proudly created with GPRM (https://gprm.itsvg.in) -->
