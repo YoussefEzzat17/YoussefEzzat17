@@ -34,7 +34,7 @@
 
 </td>
     <td width="44%" valign="middle" align="center">
-      <img src="assets/about-code.svg" width="100%" alt="An Angular component describing Youssef: Front-End Developer at Suez Canal Bank, working with Angular, TypeScript and RxJS" />
+      <img src="assets/tech-orbit.svg" width="100%" alt="Angular at the centre, with TypeScript, RxJS, HTML, CSS, Tailwind, Sass, Node.js, Spring, Git, Figma and JavaScript orbiting it" />
     </td>
   </tr>
 </table>
