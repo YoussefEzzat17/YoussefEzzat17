@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="323" viewBox="0 0 520 323" font-family="'Fira Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.5">
+<title>About me as an Angular component</title>
+<rect x="1" y="1" width="518" height="321" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="1" y="1" width="518" height="40" rx="14" fill="#161b22"/><rect x="1" y="27" width="518" height="14" fill="#161b22"/>
+<line x1="1" y1="41" x2="519" y2="41" stroke="#30363d"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+<text x="260.0" y="26" text-anchor="middle" fill="#8b949e" font-size="13">about-me.component.ts</text>
+<rect x="450" y="12" width="48" height="18" rx="9" fill="#DD0031" opacity="0.9"/><text x="474" y="25" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">TS</text>
+<defs>
+<clipPath id="c0"><rect x="24" y="66" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="109" begin="cycle.begin+0.60s" dur="0.36s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c1"><rect x="24" y="91" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="247" begin="cycle.begin+1.06s" dur="0.84s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c2"><rect x="24" y="116" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="23" begin="cycle.begin+2.00s" dur="0.20s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c3"><rect x="24" y="141" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="281" begin="cycle.begin+2.30s" dur="0.96s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c4"><rect x="24" y="166" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="255" begin="cycle.begin+3.36s" dur="0.87s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c5"><rect x="24" y="191" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="264" begin="cycle.begin+4.33s" dur="0.90s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c6"><rect x="24" y="216" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="384" begin="cycle.begin+5.33s" dur="1.32s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c7"><rect x="24" y="241" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="419" begin="cycle.begin+6.75s" dur="1.44s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<clipPath id="c8"><rect x="24" y="266" width="0" height="22"><set attributeName="width" to="0" begin="cycle.begin"/><animate attributeName="width" from="0" to="15" begin="cycle.begin+8.29s" dur="0.20s" fill="freeze" calcMode="linear"/></rect></clipPath>
+</defs>
+<g><animate id="cycle" attributeName="opacity" values="1;1;0;0" keyTimes="0;0.908;0.969;1" dur="13.0s" begin="0s;cycle.end"/>
+<text x="26" y="82" xml:space="preserve" clip-path="url(#c0)"><tspan fill="#d2a8ff">@Component</tspan><tspan fill="#c9d1d9">({</tspan></text>
+<text x="26" y="107" xml:space="preserve" clip-path="url(#c1)"><tspan fill="#79c0ff">  selector</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">&#x27;youssef-ezzat&#x27;</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text x="26" y="132" xml:space="preserve" clip-path="url(#c2)"><tspan fill="#c9d1d9">})</tspan></text>
+<text x="26" y="157" xml:space="preserve" clip-path="url(#c3)"><tspan fill="#ff7b72">export class </tspan><tspan fill="#ffa657">FrontEndDeveloper</tspan><tspan fill="#c9d1d9"> {</tspan></text>
+<text x="26" y="182" xml:space="preserve" clip-path="url(#c4)"><tspan fill="#79c0ff">  role</tspan><tspan fill="#c9d1d9"> = </tspan><tspan fill="#a5d6ff">&#x27;Angular Developer&#x27;</tspan><tspan fill="#c9d1d9">;</tspan></text>
+<text x="26" y="207" xml:space="preserve" clip-path="url(#c5)"><tspan fill="#79c0ff">  company</tspan><tspan fill="#c9d1d9"> = </tspan><tspan fill="#a5d6ff">&#x27;Suez Canal Bank&#x27;</tspan><tspan fill="#c9d1d9">;</tspan></text>
+<text x="26" y="232" xml:space="preserve" clip-path="url(#c6)"><tspan fill="#79c0ff">  stack</tspan><tspan fill="#c9d1d9"> = </tspan><tspan fill="#d2a8ff">signal</tspan><tspan fill="#a5d6ff">([&#x27;Angular&#x27;, &#x27;TS&#x27;, &#x27;RxJS&#x27;])</tspan><tspan fill="#c9d1d9">;</tspan></text>
+<text x="26" y="257" xml:space="preserve" clip-path="url(#c7)"><tspan fill="#79c0ff">  focus</tspan><tspan fill="#c9d1d9"> = </tspan><tspan fill="#d2a8ff">computed</tspan><tspan fill="#c9d1d9">(() =&gt; </tspan><tspan fill="#a5d6ff">&#x27;fast, accessible UI&#x27;</tspan><tspan fill="#c9d1d9">);</tspan></text>
+<text x="26" y="282" xml:space="preserve" clip-path="url(#c8)"><tspan fill="#c9d1d9">}</tspan></text>
+<rect width="8" height="17" fill="#DD0031"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+<set attributeName="y" to="69" begin="cycle.begin+0.60s"/>
+<animate attributeName="x" from="26" to="131" begin="cycle.begin+0.60s" dur="0.36s" fill="freeze"/>
+<set attributeName="y" to="94" begin="cycle.begin+1.06s"/>
+<animate attributeName="x" from="26" to="269" begin="cycle.begin+1.06s" dur="0.84s" fill="freeze"/>
+<set attributeName="y" to="119" begin="cycle.begin+2.00s"/>
+<animate attributeName="x" from="26" to="45" begin="cycle.begin+2.00s" dur="0.20s" fill="freeze"/>
+<set attributeName="y" to="144" begin="cycle.begin+2.30s"/>
+<animate attributeName="x" from="26" to="303" begin="cycle.begin+2.30s" dur="0.96s" fill="freeze"/>
+<set attributeName="y" to="169" begin="cycle.begin+3.36s"/>
+<animate attributeName="x" from="26" to="277" begin="cycle.begin+3.36s" dur="0.87s" fill="freeze"/>
+<set attributeName="y" to="194" begin="cycle.begin+4.33s"/>
+<animate attributeName="x" from="26" to="286" begin="cycle.begin+4.33s" dur="0.90s" fill="freeze"/>
+<set attributeName="y" to="219" begin="cycle.begin+5.33s"/>
+<animate attributeName="x" from="26" to="406" begin="cycle.begin+5.33s" dur="1.32s" fill="freeze"/>
+<set attributeName="y" to="244" begin="cycle.begin+6.75s"/>
+<animate attributeName="x" from="26" to="441" begin="cycle.begin+6.75s" dur="1.44s" fill="freeze"/>
+<set attributeName="y" to="269" begin="cycle.begin+8.29s"/>
+<animate attributeName="x" from="26" to="37" begin="cycle.begin+8.29s" dur="0.20s" fill="freeze"/>
+<set attributeName="x" to="26" begin="cycle.begin"/><set attributeName="y" to="69" begin="cycle.begin"/></rect>
+</g></svg>

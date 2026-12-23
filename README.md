@@ -21,13 +21,23 @@
 
 ## 👋 About me
 
+<table>
+  <tr>
+    <td width="56%" valign="top">
+
 - 🏦 **Front-End Developer at Suez Canal Bank**, building bilingual (English and Arabic) digital-lending applications for SMEs and doctors with Angular.
 - 🎓 **B.Sc. in Computer and Information Sciences**, Faculty of Computer and Information Sciences, Ain Shams University (2018 – 2022).
 - 🏫 **9-month Professional Diploma in Web User Interface Development (MEAN Stack)**, Information Technology Institute (ITI) (2024 – 2025).
 - ⚡ Focused on **performance and accessibility**: `@defer`, OnPush change detection, lazy loading, optimized images and SEO.
-- 🧪 Writing unit tests with **Jest** and working in **Agile (Scrum)** teams.
 - 🅰️ Creator of **[Angular Lab](https://angular-lab-omega.vercel.app/)**, a free platform that teaches modern Angular 22 in English and Arabic.
 - 🌱 Currently learning **Spring Boot** and backend design.
+
+</td>
+    <td width="44%" valign="middle" align="center">
+      <img src="assets/about-code.svg" width="100%" alt="An Angular component describing Youssef: Front-End Developer at Suez Canal Bank, working with Angular, TypeScript and RxJS" />
+    </td>
+  </tr>
+</table>
 
 ---
 
